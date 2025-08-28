@@ -1,0 +1,13 @@
+{
+"casos" :
+[
+{
+    "usuario":"standard_user",
+    "clave":"secret_sauce"
+},
+{
+    "usuario":"problem_user",
+    "clave":"secret_sauce"
+}
+]
+}
